@@ -53,7 +53,7 @@ I build **software products end to end** — interface, backend, infrastructure,
 
 <a href="https://shahabhassan.site/projects/myth"><img src="https://shahabhassan.site/images/myth.webp" width="100%" alt="MYTH — AI application generation" /></a>
 
-<h3>MYTH &nbsp;<img src="https://img.shields.io/badge/2nd%20Place%20·%20COMSATS%20Career%20Expo%202026-0C0B0A?style=flat-square&labelColor=0C0B0A&color=1A1815" alt="Award" /></h3>
+<h3>MYTH</h3>
 
 An AI platform that turns a plain English description into a real mobile app you can install on your phone — code generation, self-repair, live preview, and a signed Android build.
 
@@ -77,7 +77,7 @@ An app that helps Pakistani stock investors track what they own, what it is wort
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://shahabhassan.site/projects/chocowi"><img src="https://shahabhassan.site/images/chocowi.webp" width="100%" alt="Chocowi — multi-vendor commerce" /></a>
+<a href="https://shahabhassan.site/projects/chocowi"><img src="https://shahabhassan.site/images/chocowi.webp" width="100%" height="270px" alt="Chocowi — multi-vendor commerce" /></a>
 
 <h3>Chocowi</h3>
 
@@ -89,14 +89,14 @@ A multi-vendor marketplace for cakes, sweets and gifts, where sellers take order
 </td>
 <td width="50%" valign="top">
 
-<a href="https://shahabhassan.site/projects/landscapeqc"><img src="https://shahabhassan.site/images/landscapeqc.webp" width="100%" alt="LandscapeQC — field quality assurance" /></a>
+<a href="https://shahabhassan.site/projects/zixxt"><img src="https://shahabhassan.site/images/zixxt.webp" width="100%" height="270px" alt="ZIXXT — three markets, one platform" /></a>
 
-<h3>LandscapeQC</h3>
+<h3>ZIXXT</h3>
 
-A field tool for landscaping companies to check the quality of their work on site and prove it with photos — annotated inspections, an offline mode that syncs, and generated PDF reports.
+One marketplace running three separate markets: hiring freelancers, buying courses, and finding software — staged delivery, seller payouts, and escrowed payments.
 
-<sub><b>Next.js · Node.js · Express.js · MongoDB · Redux · Fabric.js</b></sub><br>
-<sub><a href="https://shahabhassan.site/projects/landscapeqc">View →</a></sub>
+<sub><b>Next.js · React.js · Supabase · PostgreSQL · Stripe · Tailwind CSS</b></sub><br>
+<sub><a href="https://shahabhassan.site/projects/zixxt">View →</a></sub>
 
 </td>
 </tr>
