@@ -3,8 +3,8 @@
 <h1>Shahab&nbsp;Hassan</h1>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=19&pause=1400&center=true&vCenter=true&width=620&height=40&color=C9F31D&lines=Software+Engineer+%26+Product+Builder;4%2B+years+shipping+production+software;35%2B+projects+%C2%B7+Canada+%C2%B7+Kuwait+%C2%B7+US+%C2%B7+Pakistan;Increasingly+focused+on+AI+engineering" />
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=19&pause=1400&center=true&vCenter=true&width=620&height=40&color=556E08&lines=Software+Engineer+%26+Product+Builder;4%2B+years+shipping+production+software;35%2B+projects+%C2%B7+Canada+%C2%B7+Kuwait+%C2%B7+US+%C2%B7+Pakistan;Increasingly+focused+on+AI+engineering" alt="Software Engineer &amp; Product Builder · 4+ years shipping production software · 35+ projects across Canada, Kuwait, the US and Pakistan · Increasingly focused on AI engineering" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=19&pause=1400&center=true&vCenter=true&width=620&height=40&color=C9F31D&lines=Software+Engineer+%26+Product+Developer;4%2B+years+shipping+production+software;35%2B+projects+%C2%B7+Canada+%C2%B7+Kuwait+%C2%B7+US+%C2%B7+Pakistan" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=19&pause=1400&center=true&vCenter=true&width=620&height=40&color=556E08&lines=Software+Engineer+%26+Product+Developer;4%2B+years+shipping+production+software;35%2B+projects+%C2%B7+Canada+%C2%B7+Kuwait+%C2%B7+US+%C2%B7+Pakistan" alt="Software Engineer & Product Developer · 4+ years shipping production software · 35+ projects across Canada, Kuwait, the US and Pakistan" />
 </picture>
 
 <br>
@@ -24,10 +24,6 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/%20-Open_to_opportunities-1A1815?style=flat-square&labelColor=C9F31D&color=1A1815" alt="Open to opportunities" />
-<img src="https://img.shields.io/badge/Based%20in-Rawalpindi,%20Pakistan-0C0B0A?style=flat-square&labelColor=0C0B0A&color=1A1815" alt="Rawalpindi, Pakistan" />
-<img src="https://img.shields.io/badge/Working-Remote%20%2F%20On--site-0C0B0A?style=flat-square&labelColor=0C0B0A&color=1A1815" alt="Remote or on-site" />
-
 </div>
 
 ---
@@ -36,16 +32,16 @@
 
 I build **software products end to end** — interface, backend, infrastructure, and everything in between. Four years of it: corporate engineering, a two-year remote engagement as sole developer for a Canadian agency, 100+ freelance orders for international clients, and my own products.
 
-Most of that work was private, client-owned, or under NDA. **This is me taking it public.**
+<div align="center">
 
-<table>
-<tr>
-<td align="center" width="25%"><h2>4+</h2><sub>YEARS BUILDING</sub></td>
-<td align="center" width="25%"><h2>35+</h2><sub>PROJECTS SHIPPED</sub></td>
-<td align="center" width="25%"><h2>100+</h2><sub>CLIENT ORDERS</sub></td>
-<td align="center" width="25%"><h2>11</h2><sub>DOCUMENTED CASE STUDIES</sub></td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/YEARS_BUILDING-4%2B-C9F31D?style=for-the-badge&labelColor=1A1815" alt="4+ years building" />
+<img src="https://img.shields.io/badge/PROJECTS_SHIPPED-35%2B-C9F31D?style=for-the-badge&labelColor=1A1815" alt="35+ projects shipped" />
+<img src="https://img.shields.io/badge/CLIENT_ORDERS-100%2B-C9F31D?style=for-the-badge&labelColor=1A1815" alt="100+ client orders" />
+<img src="https://img.shields.io/badge/CASE_STUDIES-11-C9F31D?style=for-the-badge&labelColor=1A1815" alt="11 documented case studies" />
+
+</div>
+
+<br>
 
 ---
 
@@ -62,7 +58,7 @@ Most of that work was private, client-owned, or under NDA. **This is me taking i
 An AI platform that turns a plain English description into a real mobile app you can install on your phone — code generation, self-repair, live preview, and a signed Android build.
 
 <sub><b>Next.js · Node.js · MongoDB · LangGraph · Flutter · Docker</b></sub><br>
-<sub><a href="https://mythai.pro">Live ↗</a> &nbsp;·&nbsp; <a href="https://shahabhassan.site/projects/myth">Case study →</a></sub>
+<sub><a href="https://shahabhassan.site/projects/myth">View →</a></sub>
 
 </td>
 <td width="50%" valign="top">
@@ -74,7 +70,7 @@ An AI platform that turns a plain English description into a real mobile app you
 An app that helps Pakistani stock investors track what they own, what it is worth and how it is doing — portfolio valuation against live prices, Shariah screening, dividend tracking. Web and mobile.
 
 <sub><b>Next.js · TypeScript · MongoDB · Flutter · Paddle · PostHog</b></sub><br>
-<sub><a href="https://qvestify.com">Live ↗</a> &nbsp;·&nbsp; <a href="https://shahabhassan.site/projects/qvestify">Case study →</a></sub>
+<sub><a href="https://shahabhassan.site/projects/qvestify">View →</a></sub>
 
 </td>
 </tr>
@@ -88,7 +84,7 @@ An app that helps Pakistani stock investors track what they own, what it is wort
 A multi-vendor marketplace for cakes, sweets and gifts, where sellers take orders for delivery or pickup — real-time chat, custom-order deposits, Stripe payments with seller payouts.
 
 <sub><b>React.js · Node.js · Express.js · MongoDB · Stripe · Socket.IO</b></sub><br>
-<sub><a href="https://chocowi.com">Live ↗</a> &nbsp;·&nbsp; <a href="https://shahabhassan.site/projects/chocowi">Case study →</a></sub>
+<sub><a href="https://shahabhassan.site/projects/chocowi">View →</a></sub>
 
 </td>
 <td width="50%" valign="top">
@@ -100,7 +96,7 @@ A multi-vendor marketplace for cakes, sweets and gifts, where sellers take order
 A field tool for landscaping companies to check the quality of their work on site and prove it with photos — annotated inspections, an offline mode that syncs, and generated PDF reports.
 
 <sub><b>Next.js · Node.js · Express.js · MongoDB · Redux · Fabric.js</b></sub><br>
-<sub><a href="https://landscapeqc.com">Live ↗</a> &nbsp;·&nbsp; <a href="https://shahabhassan.site/projects/landscapeqc">Case study →</a></sub>
+<sub><a href="https://shahabhassan.site/projects/landscapeqc">View →</a></sub>
 
 </td>
 </tr>
@@ -172,48 +168,7 @@ A field tool for landscaping companies to check the quality of their work on sit
 
 ---
 
-### `04` &nbsp; Where I am now
-
-```txt
-FULL-TIME   Full-Stack Developer · Terabit IT       on-site   Jul 2026 →
-REMOTE      Sole developer · Ramega Ent. · Canada   remote    Apr 2024 →
-FREELANCE   Fiverr · Upwork · direct clients        remote    Sep 2021 →
-BUILDING    MYTH — AI application generation
-LEARNING    the AI side properly, rather than claiming it
-```
-
-<details>
-<summary><b>&nbsp;Experience in full &nbsp;↓</b></summary>
-
-<br>
-
-**Full-Stack Developer** — Terabit IT · On-site · *Jul 2026 – Present*
-> Building and maintaining production web applications: new features, third-party API integration, bug fixing and performance work, alongside the development team.
-
-**Full-Stack Developer** — Ramega Enterprises, Canada · Remote · *Apr 2024 – Present*
-> Sole developer for a Canadian startup agency across a 2+ year engagement — design through VPS deployment and ongoing maintenance for multiple commercial platforms. Stripe buyer payments with Stripe/PayPal/Wise seller payouts and tax logic, real-time chat and notifications over Socket.IO, role-based access control and admin dashboards, AWS and Cloudinary media storage.
-> <br><sub>**Built:** Chocowi · LandscapeQC · Buylio · YouthPay</sub>
-
-**Freelance Full-Stack Developer & UI/UX Designer** — Fiverr, Upwork & Direct Clients · Remote · *Sep 2021 – Present*
-> 100+ client orders completed and 10+ full projects shipped — e-commerce platforms, dashboards and SaaS applications for international clients, with payment integrations across Stripe, PayPal and Paddle, delivered in phased models with iterative feedback.
-
-</details>
-
-<details>
-<summary><b>&nbsp;Education &nbsp;↓</b></summary>
-
-<br>
-
-| Qualification | Institution | Period |
-|---|---|---|
-| **BS Software Engineering** | COMSATS University Islamabad | *Sep 2022 – Jun 2026* |
-| **HSSC – ICS** | Punjab College, Morgah, Rawalpindi | *Sep 2020 – May 2022* |
-
-</details>
-
----
-
-### `05` &nbsp; A note on this account
+### `04` &nbsp; A note on this account
 
 Most of what I have built is **client-owned, private, or under NDA** — so this account is not the record of the work. The portfolio is: eleven projects written up in depth, with the architecture, the problems worth solving, the decisions and the screenshots.
 
@@ -224,13 +179,13 @@ Most of what I have built is **client-owned, private, or under NDA** — so this
   <img src="https://img.shields.io/badge/%20-READ_THE_CASE_STUDIES_→-1A1815?style=for-the-badge&labelColor=C9F31D&color=1A1815" alt="Read the case studies" />
 </a>
 
-<br><br>
+<br>
 
 ---
 
 <br>
 
-### `06` &nbsp; Let's build something
+### `05` &nbsp; Let's build something
 
 <p>Hiring, have a product that needs building, or an idea worth talking through?<br>
 Every message reaches me directly — I answer each one myself.</p>
